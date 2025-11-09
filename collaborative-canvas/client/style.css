@@ -1,0 +1,8 @@
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,Helvetica,sans-serif}
+body,html,#canvasWrap{height:100%}
+#topbar{display:flex;align-items:center;gap:12px;padding:8px;background:#f3f3f3;border-bottom:1px solid #ddd}
+#canvasWrap{position:relative;height:calc(100% - 48px)}
+canvas{display:block}
+canvas.overlay{position:absolute;left:0;top:0;pointer-events:none}
+#tools input, #tools button{margin-right:6px}
+#users{margin-left:auto;padding-right:8px}
